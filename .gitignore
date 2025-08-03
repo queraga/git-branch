@@ -1,0 +1,8 @@
+# To ignore# Ignore macOS system files
+.DS_Store
+
+# Ignore logs
+*.log
+
+# Ignore local environment variables
+.env
